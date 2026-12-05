@@ -11,18 +11,11 @@ Pacotes x86_64 compilados e testados em Debian 13.
 - [Baixar AppImage](https://github.com/soutatsukishiro/roartine-downloads/raw/refs/heads/linux-preview-0.1.0/Roartine-Linux-x64.AppImage)
 - [Baixar checksums SHA-256](https://github.com/soutatsukishiro/roartine-downloads/raw/refs/heads/linux-preview-0.1.0/SHA256SUMS.txt)
 
-## Última versão estável
+## Releases
 
-[![Versão estável](https://img.shields.io/github/v/release/soutatsukishiro/roartine-downloads?label=vers%C3%A3o%20est%C3%A1vel)](https://github.com/soutatsukishiro/roartine-downloads/releases/latest)
-
-| Plataforma | Download |
-| --- | --- |
-| Windows x86_64 | [Instalador .exe](https://github.com/soutatsukishiro/roartine-downloads/releases/latest/download/Roartine-Windows-x64.exe) |
-| Linux x86_64 | [AppImage](https://github.com/soutatsukishiro/roartine-downloads/releases/latest/download/Roartine-Linux-x64.AppImage) · [Pacote .deb](https://github.com/soutatsukishiro/roartine-downloads/releases/latest/download/Roartine-Linux-x64.deb) |
-| Android | [APK para ARM32, ARM64 e x86_64](https://github.com/soutatsukishiro/roartine-downloads/releases/latest/download/Roartine-Android-universal.apk) |
-
-Esses endereços passam a servir arquivos após a primeira publicação. Todas as
-versões, notas de versão e checksums estão em [Releases](https://github.com/soutatsukishiro/roartine-downloads/releases).
+O [histórico público](https://github.com/soutatsukishiro/roartine-downloads/releases)
+reúne as versões estáveis, as notas e os checksums assinados quando publicados.
+A prévia Linux acima já está disponível pelos links diretos.
 
 - **Windows** — use Windows 10 ou 11 x64 com WebView2 e execute o instalador.
 - **Linux** — use x86_64 com glibc 2.39 ou mais recente. Para o AppImage, torne o arquivo executável e tenha FUSE 2. Para o Debian, execute `sudo apt install ./Roartine-Linux-x64.deb`.
