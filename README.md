@@ -3,6 +3,14 @@
 Versões compiladas do Roartine, um aplicativo com rotinas guiadas, agenda,
 foco e notas locais.
 
+## Prévia Linux 0.1.0
+
+Pacotes x86_64 compilados e testados em Debian 13.
+
+- [Baixar pacote Debian](https://github.com/soutatsukishiro/roartine-downloads/raw/refs/heads/linux-preview-0.1.0/Roartine-Linux-x64.deb)
+- [Baixar AppImage](https://github.com/soutatsukishiro/roartine-downloads/raw/refs/heads/linux-preview-0.1.0/Roartine-Linux-x64.AppImage)
+- [Baixar checksums SHA-256](https://github.com/soutatsukishiro/roartine-downloads/raw/refs/heads/linux-preview-0.1.0/SHA256SUMS.txt)
+
 ## Última versão estável
 
 [![Versão estável](https://img.shields.io/github/v/release/soutatsukishiro/roartine-downloads?label=vers%C3%A3o%20est%C3%A1vel)](https://github.com/soutatsukishiro/roartine-downloads/releases/latest)
